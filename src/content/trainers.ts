@@ -98,6 +98,19 @@
 // to Maria Arellano and James Petersen -- both are General Managers in
 // addition to being personal trainers. Shown above `role` on their card
 // and expanded profile. No other field changed for either of them.
+//
+// Trainer Roster Update: Tolga Minic added (client-supplied headline and
+// biography, used verbatim in `story`). No certifications were supplied,
+// so `credentials` is left empty rather than inventing any -- his 15+
+// years of experience and athletic background (competitive swimming,
+// Turkey national American football) are listed in `specialties` as
+// background, not credentials, same treatment as Will Roberts' tenure
+// above. No headshot is available yet; TrainersGrid.tsx's
+// SLUGS_WITHOUT_PHOTO_YET now includes his slug so he renders the
+// existing on-brand photo-placeholder (not a stock/AI photo) until a real
+// headshot is supplied. Appended at the end of the roster rather than
+// inserted into the existing client-supplied seniority order, since no
+// seniority position was given for him.
 
 export type Trainer = {
   slug: string;
@@ -332,6 +345,23 @@ As a NASM Certified Personal Trainer with additional training in Integrated Core
 I'm excited to join the GET Age Fit team and believe that at any age, we can continue to challenge ourselves, build confidence, improve our mobility, and get stronger!
 
 Please come in and let me show you how to look and feel your best!`,
+    photoLabel: "Trainer photo needed",
+  },
+  {
+    slug: "tolga-minic",
+    name: "Tolga Minic",
+    role: "Personal Trainer",
+    credentials: [],
+    specialties: [
+      "15+ years of coaching experience",
+      "Former competitive swimmer & Turkey National American football player",
+      "Strength & conditioning, bodybuilding, functional training & Pilates",
+      "Beginners and older adults to competitive athletes & post-physical-therapy clients",
+    ],
+    philosophy: needsPhilosophy,
+    story: `With over 15 years of coaching experience across premium fitness clubs, resorts, team environments, and my own private studio in Istanbul, I build training programs that meet clients exactly where they are. From first-time beginners and older adults to competitive athletes and clients rebuilding strength after physical therapy, I combine structured progressions with real-world accountability.
+
+My background spans strength and conditioning, bodybuilding, functional training, Pilates, swimming, and athletic performance. Whether your goal is pain-free movement, body recomposition, or peak performance, every program is tailored to your body, pace, and long-term results.`,
     photoLabel: "Trainer photo needed",
   },
 ];

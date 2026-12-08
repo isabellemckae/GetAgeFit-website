@@ -23,6 +23,9 @@ import { TrainerBioModal } from "@/components/content/TrainerBioModal";
  * is empty for now — kept in place (rather than removing the mechanism)
  * for the next trainer added without a photo yet.
  *
+ * Trainer Roster Update: that "next trainer" is Tolga Minic — no headshot
+ * supplied yet, so his slug lives here until a real photo file exists.
+ *
  * Trainer Bio Simplification (Theo, direct request): the default card no
  * longer shows certification/specialty badges at all — BadgeGroup (with
  * its per-card "how many whole badges fit" measuring logic) is gone
@@ -35,7 +38,7 @@ import { TrainerBioModal } from "@/components/content/TrainerBioModal";
  * TrainerBioModal.tsx's expanded view, specialties before certifications
  * per the new information hierarchy, as plain lists rather than badges.
  */
-const SLUGS_WITHOUT_PHOTO_YET = new Set<string>([]);
+const SLUGS_WITHOUT_PHOTO_YET = new Set<string>(["tolga-minic"]);
 
 // Client-directed (Demo #6): several trainers' /images/trainers/<slug>.webp
 // file is reused decoratively elsewhere on the site (founder page team
