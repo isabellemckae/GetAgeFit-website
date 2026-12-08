@@ -356,7 +356,7 @@ Please come in and let me show you how to look and feel your best!`,
   {
     slug: "tolga-minic",
     name: "Tolga Minic",
-    role: "Personal Trainer",
+    role: "Certified Personal Trainer",
     credentials: [
       "ISSA Personal Trainer Certification",
       "Professional Personal Trainer Certificate (Bodybuilding Federation)",
