@@ -100,12 +100,18 @@
 // and expanded profile. No other field changed for either of them.
 //
 // Trainer Roster Update: Tolga Minic added (client-supplied headline and
-// biography, used verbatim in `story`). No certifications were supplied,
-// so `credentials` is left empty rather than inventing any -- his 15+
-// years of experience and athletic background (competitive swimming,
-// Turkey national American football) are listed in `specialties` as
-// background, not credentials, same treatment as Will Roberts' tenure
-// above. No headshot is available yet; TrainersGrid.tsx's
+// biography, used verbatim in `story`). `credentials` holds his 11
+// client-supplied certifications verbatim (minor formatting only, e.g.
+// adding a parenthetical for the issuing body, matching house style for
+// Jim Zach's "CPR/AED (American Red Cross)" and Will Roberts' "ACE
+// Certified Personal Trainer (ACE-CPT)"); nothing added or inferred
+// beyond what was supplied. `specialties` is kept to background/clientele
+// descriptors that aren't themselves named certifications (tenure,
+// athletic history, client range) so the two sections don't duplicate
+// each other -- items now covered by a named certificate (bodybuilding,
+// Pilates, swimming) were removed from `specialties` once the
+// corresponding credential was added; his full original bio wording is
+// unchanged in `story`. No headshot is available yet; TrainersGrid.tsx's
 // SLUGS_WITHOUT_PHOTO_YET now includes his slug so he renders the
 // existing on-brand photo-placeholder (not a stock/AI photo) until a real
 // headshot is supplied. Appended at the end of the roster rather than
@@ -351,11 +357,22 @@ Please come in and let me show you how to look and feel your best!`,
     slug: "tolga-minic",
     name: "Tolga Minic",
     role: "Personal Trainer",
-    credentials: [],
+    credentials: [
+      "ISSA Personal Trainer Certification",
+      "Professional Personal Trainer Certificate (Bodybuilding Federation)",
+      "1st Class Bodybuilding Certificate for Assistant Coach",
+      "2nd Class Bodybuilding Certificate for Assistant Coach",
+      "1st Class Pilates Trainer Certificate",
+      "1st Class Swimming Coach Certificate",
+      "Lagree Megaformer Instructor Certificate",
+      "Plyometrics and Olympic Lifting Certificate",
+      "TREPS Academy of Nutrition and Dietetics – Fitness Nutrition Certificate",
+      "Istanbul University – Functional Sports Anatomy Certificate",
+      "Life Fitness Experience Day Certificate",
+    ],
     specialties: [
-      "15+ years of coaching experience",
+      "15+ years of coaching experience across premium clubs, resorts, and his own private studio",
       "Former competitive swimmer & Turkey National American football player",
-      "Strength & conditioning, bodybuilding, functional training & Pilates",
       "Beginners and older adults to competitive athletes & post-physical-therapy clients",
     ],
     philosophy: needsPhilosophy,
