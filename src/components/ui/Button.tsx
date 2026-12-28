@@ -11,8 +11,14 @@ const base =
   "inline-flex items-center justify-center gap-2 rounded-full font-semibold transition-all duration-300 ease-soft focus-visible:outline-none disabled:opacity-50 disabled:pointer-events-none hover:-translate-y-0.5 active:translate-y-0";
 
 const variants: Record<Variant, string> = {
+  // PDF homepage redesign (client-directed): every retained consultation/
+  // session-scheduling button must be dark purple. "primary" is this
+  // codebase's one consultation-CTA variant (every call site either uses
+  // it bare for that exact purpose, or opts into secondary/ghost/light
+  // for something else), so recoloring it here is a single, sitewide fix
+  // rather than hunting down every call site individually.
   primary:
-    "bg-gradient-to-br from-sage-600 to-sage-800 text-sand-50 shadow-glow-sage hover:from-sage-700 hover:to-sage-900",
+    "bg-gradient-to-br from-plum-700 to-plum-900 text-sand-50 shadow-glow-plum hover:from-plum-800 hover:to-plum-950",
   secondary:
     "bg-transparent text-sage-800 border-[1.5px] border-sage-700/50 hover:border-sage-700 hover:bg-sage-50",
   ghost: "bg-transparent text-ink-800 hover:bg-ink-100",

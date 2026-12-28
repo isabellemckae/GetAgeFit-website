@@ -5,7 +5,12 @@ import { useState } from "react";
 export type FAQItem = { question: string; answer: string };
 
 export function FAQAccordion({ items }: { items: FAQItem[] }) {
-  const [openIndex, setOpenIndex] = useState<number | null>(0);
+  // FAQ page redesign (client-directed): every question starts collapsed,
+  // including the first — previously `0` auto-expanded the first item,
+  // which is what the brief's "featured question appearing separately at
+  // the top" was actually describing (this is a shared component, so the
+  // fix is one line here rather than per-page markup).
+  const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   return (
     <div className="divide-y divide-ink-100 rounded-xl2 border border-ink-100 bg-white">

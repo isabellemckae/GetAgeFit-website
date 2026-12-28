@@ -249,7 +249,7 @@ export default function ProgramsPage() {
             firsthand, we&rsquo;ll walk you through the investment, openly
             and honestly.
           </p>
-          <p className="mb-6 text-sm text-ink-500">
+          <p className="text-sm text-ink-500">
             For more info, check out our{" "}
             <Link
               href="/faq"
@@ -259,15 +259,6 @@ export default function ProgramsPage() {
             </Link>
             .
           </p>
-          <Button
-            href={cta.qualify.href}
-            variant="secondary"
-            size="lg"
-            trackCta={cta.qualify.label}
-            trackLocation="programs-investment"
-          >
-            {cta.qualify.label}
-          </Button>
         </div>
       </Section>
 

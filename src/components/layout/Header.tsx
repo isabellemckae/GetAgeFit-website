@@ -115,15 +115,6 @@ export function Header() {
             >
               {cta.primary.label}
             </Button>
-            <Button
-              href={cta.qualify.href}
-              variant="secondary"
-              size="lg"
-              trackCta={cta.qualify.label}
-              trackLocation="mobile-nav"
-            >
-              {cta.qualify.label}
-            </Button>
           </div>
         </nav>
       </div>

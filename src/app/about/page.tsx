@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { Section, Eyebrow } from "@/components/ui/Section";
 import { ResponsiveImage } from "@/components/ui/ResponsiveImage";
-
-import { CTASection } from "@/components/content/CTASection";
+import { Button } from "@/components/ui/Button";
+import { cta } from "@/lib/site-config";
 import { pageOpenGraph } from "@/lib/seo";
 
 // Restored as its own page (client-directed): About and Founder were split
@@ -132,20 +132,37 @@ export default function AboutPage() {
                 and 18 certified trainers. Confirm current figures with
                 Theo before publishing any of them. */}
           </div>
-          <ResponsiveImage
-            src="/images/trainers/paula-jones.webp"
-            alt="Paula Jones, GetAgeFit personal trainer"
-            placeholderLabel="Studio photo needed"
-            aspect="aspect-[3/4]"
-            imageClassName="object-top"
-            className="shadow-soft"
-          >
-            <div className="photo-tint-sage-diagonal" />
-          </ResponsiveImage>
+          <div>
+            <ResponsiveImage
+              src="/images/trainers/paula-jones.webp"
+              alt="Paula Jones, GetAgeFit personal trainer"
+              placeholderLabel="Studio photo needed"
+              aspect="aspect-[3/4]"
+              imageClassName="object-top"
+              className="shadow-soft"
+            >
+              <div className="photo-tint-sage-diagonal" />
+            </ResponsiveImage>
+            {/* PDF redesign (client-directed): "keep Paula's photograph
+                and the consultation button underneath her photograph" —
+                flagged in the completion report: no button previously
+                existed at this location (Paula's photo here illustrates
+                the studio, with no CTA of its own), so this is a new
+                addition to satisfy that instruction, not a preserved
+                pre-existing element. */}
+            <div className="mt-6 text-center">
+              <Button
+                href={cta.primary.href}
+                size="lg"
+                trackCta={cta.primary.label}
+                trackLocation="about-page-paula"
+              >
+                {cta.primary.label}
+              </Button>
+            </div>
+          </div>
         </div>
       </Section>
-
-      <CTASection location="about-page" />
     </>
   );
 }

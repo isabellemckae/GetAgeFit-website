@@ -23,25 +23,23 @@ export function CTASection({
           </p>
           <h2 className="mb-5 text-3xl text-sand-50 md:text-4xl">{heading}</h2>
           <p className="mb-9 text-lg leading-relaxed text-sand-200/90">{body}</p>
-          <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
+          <div className="flex items-center justify-center">
+            {/* PDF redesign (client-directed): was `variant="light"` (a
+                cream pill, deliberately contrasted against this section's
+                dark background) — changed to the default dark-purple
+                `primary` variant per the global "every consultation
+                button must be dark purple" instruction. Flagged for
+                visual review: a dark-purple button on this section's
+                dark-mesh background has less separation from the page
+                than the previous light button did; the `shadow-glow-plum`
+                glow is relied on to keep it visible. */}
             <Button
               href={cta.primary.href}
-              variant="light"
               size="lg"
               trackCta={cta.primary.label}
               trackLocation={location}
             >
               {cta.primary.label}
-            </Button>
-            <Button
-              href={cta.qualify.href}
-              variant="secondary"
-              size="lg"
-              className="border-sand-50/40 text-sand-50 hover:border-sand-50 hover:bg-sand-50/10"
-              trackCta={cta.qualify.label}
-              trackLocation={location}
-            >
-              {cta.qualify.label}
             </Button>
           </div>
         </div>

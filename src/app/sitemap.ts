@@ -9,7 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/programs",
     "/trainers",
     "/about",
-    "/founder",
+    "/supplements",
     "/resources",
     "/faq",
     "/contact",

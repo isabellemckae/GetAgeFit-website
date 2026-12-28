@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Section, Eyebrow } from "@/components/ui/Section";
-import { CTASection } from "@/components/content/CTASection";
 import { ResponsiveImage } from "@/components/ui/ResponsiveImage";
 
 // Demo #6 (client-directed): the previous article listing here was
@@ -61,8 +60,6 @@ export default function ResourcesPage() {
           </p>
         </div>
       </Section>
-
-      <CTASection location="resources-page" />
     </>
   );
 }

@@ -10,11 +10,18 @@
        for now — no font installed. Once a typeface is approved, redefine
        these two variables (e.g. to a next/font-generated variable) and
        every `font-display`/`font-sans` utility across the app picks it
-       up automatically. Do not hand-edit font stacks at call sites. */
-    --font-display: ui-serif, Georgia, "Iowan Old Style", "Palatino Linotype",
-      serif;
-    --font-sans: ui-sans-serif, -apple-system, BlinkMacSystemFont,
-      "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+       up automatically. Do not hand-edit font stacks at call sites.
+       PDF homepage redesign (client-directed): the decorative serif
+       display face is removed sitewide — `--font-display` now matches
+       `--font-sans`, both anchored on Helvetica Neue per instruction.
+       Helvetica Neue itself isn't a web-safe/bundled font (no license or
+       font file is present in this repo), so this is a system-font
+       fallback stack, not the actual licensed typeface — flagged in the
+       completion report. "Helvetica" (desktop macOS/most Linux) and
+       Arial (Windows, metric-compatible) are the closest available
+       fallbacks before the generic sans-serif catch-all. */
+    --font-display: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
   }
 
   html {

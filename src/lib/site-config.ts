@@ -47,7 +47,7 @@ export const primaryNav: NavLink[] = [
   { label: "Programs", href: "/programs" },
   { label: "Trainers", href: "/trainers" },
   { label: "About", href: "/about" },
-  { label: "Founder", href: "/founder" },
+  { label: "Supplements", href: "/supplements" },
   { label: "Resources", href: "/resources" },
 ];
 
@@ -61,7 +61,10 @@ export const footerNav: NavLink[] = [
 // Consistent CTA hierarchy — see PROMPT §33. Do not introduce competing
 // primary CTAs; every page should point back to one of these.
 export const cta = {
-  primary: { label: "Schedule your free consultation", href: "/consultation" },
+  primary: {
+    label: "Schedule your complimentary consultation",
+    href: "/consultation",
+  },
   secondary: { label: "See How It Works", href: "/how-it-works" },
   qualify: {
     label: "Find Out If GetAgeFit Is Right for You",
