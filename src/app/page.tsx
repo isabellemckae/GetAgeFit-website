@@ -198,9 +198,11 @@ export default function HomePage() {
             Are you noticing changes in your body?
           </h2>
           <p className="mb-6 text-base font-bold leading-relaxed text-white sm:text-lg">
-            Gaining or losing weight? Declining muscle and strength? Balance
-            becoming more of an issue? Concerned about bone density? Not as
-            energetic or capable as you would like?
+            Gaining or losing weight? Declining muscle and strength?
+            <br />
+            Balance becoming more of an issue? Concerned about bone density?
+            <br />
+            Not as energetic or capable as you would like?
           </p>
           <p className="text-base font-bold leading-relaxed text-white sm:text-lg">
             You don&rsquo;t have to accept these changes
@@ -227,23 +229,14 @@ export default function HomePage() {
       <div className="px-6 pb-10 sm:px-10">
         <div className="grid gap-6 sm:grid-cols-[0.8fr_1.2fr] sm:items-center sm:gap-8">
           <div>
-            <div className="border border-ink-900 p-1">
-              <Image
-                src="/images/homepage/theo-quote-photo.webp"
-                alt="Theo Thurston, Owner and Founder of Get Age Fit"
-                width={526}
-                height={724}
-                sizes="300px"
-                className="h-auto w-full object-cover"
-              />
-            </div>
-            <p className="mt-3 text-center text-sm font-bold text-ink-900 sm:text-left">
-              Theo Thurston, Owner and Founder
-              <br />
-              <span className="font-normal text-ink-500">
-                25+ years experience, age 73
-              </span>
-            </p>
+            <Image
+              src="/images/homepage/theo-quote-photo.webp"
+              alt="Theo Thurston, Owner and Founder of Get Age Fit"
+              width={448}
+              height={544}
+              sizes="300px"
+              className="h-auto w-full object-cover"
+            />
           </div>
           <div>
             <p className="text-[0.95rem] italic leading-relaxed text-ink-800 sm:text-base">
