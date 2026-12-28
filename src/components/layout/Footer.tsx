@@ -1,7 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Container } from "@/components/ui/Container";
-import { Button } from "@/components/ui/Button";
 import { primaryNav, cta, siteConfig } from "@/lib/site-config";
 
 export function Footer() {
@@ -19,19 +18,10 @@ export function Footer() {
               height={81}
               className="mb-3 h-7 w-auto"
             />
-            <p className="mb-6 max-w-xs text-sm leading-relaxed text-sand-200/80">
+            <p className="max-w-xs text-sm leading-relaxed text-sand-200/80">
               {siteConfig.tagline} Healthy-aging coaching for adults 40+ in
               Georgetown, Texas.
             </p>
-            <Button
-              href={cta.primary.href}
-              size="md"
-              variant="light"
-              trackCta={cta.primary.label}
-              trackLocation="footer"
-            >
-              {cta.primary.label}
-            </Button>
           </div>
 
           <div>
