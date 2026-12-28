@@ -118,26 +118,54 @@ function GoldStar() {
   );
 }
 
+// Positions measured directly (as % of the cluster's own bounding box)
+// off the client-supplied reference screenshot of the intended
+// composition: main photo un-rotated and roughly centered, three smaller
+// photos overlapping at the top-right, bottom-left, and bottom-right
+// corners, each rotated. Photos themselves are the four new headshots
+// supplied directly for this section (public/images/trainers/homepage/),
+// not the existing full-body Trainers-page photos.
 const trainerPhotos = [
   {
     slug: "jim-zach",
     alt: "Jim Zach, GetAgeFit personal trainer",
-    className: "relative z-20 w-[62%] rotate-[-1deg]",
+    style: { left: "19%", top: "15%", width: "47%", height: "70%", zIndex: 10 },
   },
   {
     slug: "chip-collerain",
     alt: "Chip Collerain, GetAgeFit personal trainer",
-    className: "absolute right-0 top-0 z-10 w-[40%] rotate-[9deg]",
+    style: {
+      left: "60%",
+      top: "0%",
+      width: "40%",
+      height: "54%",
+      transform: "rotate(22deg)",
+      zIndex: 20,
+    },
   },
   {
     slug: "isa-lozano",
     alt: "Isa Lozano, GetAgeFit personal trainer",
-    className: "absolute bottom-0 left-0 z-30 w-[38%] rotate-[-7deg]",
+    style: {
+      left: "0%",
+      top: "56%",
+      width: "27%",
+      height: "44%",
+      transform: "rotate(-16deg)",
+      zIndex: 20,
+    },
   },
   {
     slug: "maria-arellano",
     alt: "Maria Arellano, GetAgeFit personal trainer",
-    className: "absolute bottom-[-8%] right-0 z-10 w-[36%] rotate-[6deg]",
+    style: {
+      left: "70%",
+      top: "59%",
+      width: "30%",
+      height: "41%",
+      transform: "rotate(-4deg)",
+      zIndex: 20,
+    },
   },
 ];
 
@@ -378,20 +406,27 @@ export default function HomePage() {
 
       {/* SECTION 6 — OUR PEOPLE MAKE THE DIFFERENCE */}
       <div className="px-6 py-12 sm:px-10">
-        <div className="grid gap-8 sm:grid-cols-[1fr_1.1fr] sm:items-center">
+        <div className="grid gap-10 sm:grid-cols-[1fr_1.3fr] sm:items-start">
           <h2 className="text-3xl font-black leading-[1.05] text-ink-900 sm:text-4xl">
             Our People Make The Difference.
           </h2>
-          <div className="relative mx-auto aspect-[4/5] w-full max-w-[280px]">
+          <div
+            className="relative mx-auto w-full max-w-[380px]"
+            style={{ aspectRatio: "695/560" }}
+          >
             {trainerPhotos.map((t) => (
-              <div key={t.slug} className={`${t.className} border border-ink-900`}>
+              <div
+                key={t.slug}
+                className="absolute border border-ink-900 bg-white"
+                style={t.style}
+              >
                 <Image
-                  src={`/images/trainers/${t.slug}.webp`}
+                  src={`/images/trainers/homepage/${t.slug}.webp`}
                   alt={t.alt}
                   width={500}
-                  height={625}
-                  sizes="200px"
-                  className="h-auto w-full object-cover"
+                  height={500}
+                  sizes="250px"
+                  className="h-full w-full object-cover"
                 />
               </div>
             ))}
