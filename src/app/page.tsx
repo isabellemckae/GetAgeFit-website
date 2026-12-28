@@ -239,7 +239,7 @@ export default function HomePage() {
                 className="h-auto w-full object-cover"
               />
             </div>
-            <p className="mt-3 text-center text-sm font-bold text-ink-900 sm:text-left">
+            <p className="mt-3 text-center text-sm font-bold text-ink-900">
               Theo Thurston, Owner and Founder
               <br />
               <span className="font-normal text-ink-500">
