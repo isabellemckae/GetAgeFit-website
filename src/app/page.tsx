@@ -152,7 +152,7 @@ export default function HomePage() {
     // reference instead of reading as a generic wide modern homepage.
     <div className="mx-auto max-w-[820px] bg-white">
       {/* SECTION 1 — HERO */}
-      <div className="px-6 pb-8 pt-10 text-center sm:px-10">
+      <div className="px-6 pb-8 pt-16 text-center sm:px-10 sm:pt-20">
         <h1 className="mb-1 text-[2.1rem] font-black uppercase leading-[1.05] tracking-tight text-ink-900 sm:text-5xl">
           Stronger at Every Age.
         </h1>
@@ -225,14 +225,14 @@ export default function HomePage() {
 
       {/* SECTION 3 — THEO'S INTRODUCTION (two columns, no card/shadow) */}
       <div className="px-6 pb-10 sm:px-10">
-        <div className="grid gap-6 sm:grid-cols-[0.8fr_1.2fr] sm:gap-8">
+        <div className="grid gap-6 sm:grid-cols-[0.8fr_1.2fr] sm:items-center sm:gap-8">
           <div>
             <div className="border border-ink-900 p-1">
               <Image
-                src="/images/founder/theo-thurston.webp"
+                src="/images/homepage/theo-quote-photo.webp"
                 alt="Theo Thurston, Owner and Founder of Get Age Fit"
-                width={600}
-                height={600}
+                width={526}
+                height={724}
                 sizes="300px"
                 className="h-auto w-full object-cover"
               />
