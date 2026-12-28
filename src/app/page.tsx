@@ -99,7 +99,9 @@ function GoldStar() {
 // corners, each rotated. Photos themselves are the four new headshots
 // supplied directly for this section (public/images/trainers/homepage/),
 // not the existing full-body Trainers-page photos.
-const clientPhotos = Array.from({ length: 20 }, (_, i) =>
+// 21st photo is desktop-only (fills out the 7-column grid evenly);
+// mobile keeps the clean 4-column x 5-row grid of the first 20.
+const clientPhotos = Array.from({ length: 21 }, (_, i) =>
   String(i + 1).padStart(2, "0"),
 );
 
@@ -340,7 +342,12 @@ export default function HomePage() {
 
         <div className="my-8 grid grid-cols-4 gap-2 sm:grid-cols-7">
           {clientPhotos.map((n) => (
-            <div key={n} className="aspect-square">
+            <div
+              key={n}
+              className={
+                n === "21" ? "hidden aspect-square sm:block" : "aspect-square"
+              }
+            >
               <Image
                 src={`/images/homepage/clients/client-${n}.webp`}
                 alt="Get Age Fit client"
