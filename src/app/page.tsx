@@ -229,14 +229,23 @@ export default function HomePage() {
       <div className="px-6 pb-10 sm:px-10">
         <div className="grid gap-6 sm:grid-cols-[0.8fr_1.2fr] sm:items-center sm:gap-8">
           <div>
-            <Image
-              src="/images/homepage/theo-quote-photo.webp"
-              alt="Theo Thurston, Owner and Founder of Get Age Fit"
-              width={448}
-              height={544}
-              sizes="300px"
-              className="h-auto w-full object-cover"
-            />
+            <div className="border border-ink-900 p-1">
+              <Image
+                src="/images/homepage/theo-quote-photo.webp"
+                alt="Theo Thurston, Owner and Founder of Get Age Fit"
+                width={448}
+                height={544}
+                sizes="300px"
+                className="h-auto w-full object-cover"
+              />
+            </div>
+            <p className="mt-3 text-center text-sm font-bold text-ink-900 sm:text-left">
+              Theo Thurston, Owner and Founder
+              <br />
+              <span className="font-normal text-ink-500">
+                25+ years experience, age 73
+              </span>
+            </p>
           </div>
           <div>
             <p className="text-[0.95rem] italic leading-relaxed text-ink-800 sm:text-base">
