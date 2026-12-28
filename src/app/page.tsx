@@ -55,8 +55,6 @@ const PDF = {
   purple: "#871a8f", // every scheduling button
   lightGray: "#d3d2d2", // reviews + "Have Questions?" section backgrounds
   photoGray: "#bdbcbc", // placeholder photo swatches
-  badgeGreen: "#709b2b", // hero service-badge green
-  badgePurple: "#4e3c6c", // hero service-badge purple (distinct from the button purple)
   gold: "#c28209", // review stars
 };
 
@@ -83,30 +81,6 @@ function PdfButton({
     >
       {children}
     </a>
-  );
-}
-
-function ServiceBadge({
-  label,
-  color,
-  icon,
-}: {
-  label: string;
-  color: string;
-  icon: ReactNode;
-}) {
-  return (
-    <div
-      className="flex flex-1 items-center justify-between gap-2 px-3 py-2.5 sm:px-4 sm:py-3"
-      style={{ backgroundColor: color }}
-    >
-      <p className="text-[0.65rem] font-black uppercase leading-tight text-white sm:text-xs">
-        {label}
-      </p>
-      <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded bg-white sm:h-7 sm:w-7">
-        {icon}
-      </span>
-    </div>
   );
 }
 
@@ -193,47 +167,21 @@ export default function HomePage() {
         </p>
       </div>
 
-      <div className="relative">
-        <Image
-          src="/images/training/hero-strength-duo.webp"
-          alt="Get Age Fit clients training with their personal trainer"
-          width={1600}
-          height={840}
-          sizes="820px"
-          className="h-auto w-full object-cover"
-          style={{ aspectRatio: "16/9" }}
-        />
-        <div className="absolute inset-x-0 bottom-0 flex">
-          <ServiceBadge
-            label={"Age-Specific\nPersonal Training"}
-            color={PDF.badgeGreen}
-            icon={
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke={PDF.badgeGreen} strokeWidth="2.5">
-                <path d="M6 6l12 12M6 18L18 6" strokeLinecap="round" />
-              </svg>
-            }
-          />
-          <ServiceBadge
-            label={"Tailored\nNutrition Plans"}
-            color={PDF.badgePurple}
-            icon={
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke={PDF.badgePurple} strokeWidth="2">
-                <circle cx="12" cy="12" r="8" />
-                <path d="M12 8v4l3 2" strokeLinecap="round" />
-              </svg>
-            }
-          />
-          <ServiceBadge
-            label={"Customized\nCardio Strategy"}
-            color={PDF.badgeGreen}
-            icon={
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke={PDF.badgeGreen} strokeWidth="2.5">
-                <path d="M3 12h4l2-6 4 12 2-6h6" strokeLinecap="round" strokeLinejoin="round" />
-              </svg>
-            }
-          />
-        </div>
-      </div>
+      {/* Client-supplied exact crop from the PDF itself (photo + the three
+          service badges baked in as one flat image) — replaces the
+          earlier build's wrong stock-looking photo and separately-coded
+          badge overlay. Flagged: the badges are no longer editable HTML
+          (text/colors can't change without re-cropping the image), which
+          is the deliberate trade-off for pixel-exact accuracy here. */}
+      <Image
+        src="/images/homepage/hero-pdf-exact.webp"
+        alt="Get Age Fit clients training with their personal trainer — age-specific personal training, tailored nutrition plans, and customized cardio strategy"
+        width={1598}
+        height={775}
+        sizes="820px"
+        priority
+        className="h-auto w-full"
+      />
 
       <div className="px-6 py-8 text-center sm:px-10">
         <p className="mx-auto mb-7 max-w-[32rem] text-base leading-relaxed text-ink-800 sm:text-lg">
