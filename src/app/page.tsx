@@ -99,6 +99,10 @@ function GoldStar() {
 // corners, each rotated. Photos themselves are the four new headshots
 // supplied directly for this section (public/images/trainers/homepage/),
 // not the existing full-body Trainers-page photos.
+const clientPhotos = Array.from({ length: 20 }, (_, i) =>
+  String(i + 1).padStart(2, "0"),
+);
+
 const trainerPhotos = [
   {
     slug: "jim-zach",
@@ -334,13 +338,18 @@ export default function HomePage() {
           </span>
         )}
 
-        <div className="my-8 grid grid-cols-4 gap-px sm:grid-cols-7">
-          {Array.from({ length: 21 }).map((_, i) => (
-            <div
-              key={i}
-              className="aspect-square"
-              style={{ backgroundColor: PDF.photoGray }}
-            />
+        <div className="my-8 grid grid-cols-4 gap-2 sm:grid-cols-7">
+          {clientPhotos.map((n) => (
+            <div key={n} className="aspect-square">
+              <Image
+                src={`/images/homepage/clients/client-${n}.webp`}
+                alt="Get Age Fit client"
+                width={144}
+                height={144}
+                sizes="100px"
+                className="h-full w-full object-cover"
+              />
+            </div>
           ))}
         </div>
 
