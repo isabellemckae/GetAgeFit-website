@@ -415,8 +415,8 @@ export default function HomePage() {
         </p>
         <div className="grid gap-4 sm:grid-cols-[0.9fr_1.6fr] sm:items-start">
           <p
-            className="text-[7rem] leading-none text-white sm:text-[9rem]"
-            style={{ fontFamily: "'Bodoni Moda', serif", fontWeight: 400 }}
+            className="text-[10rem] leading-none text-ink-900 sm:text-[13rem]"
+            style={{ fontFamily: "'Bodoni Moda', serif", fontWeight: 700 }}
           >
             Q
           </p>
