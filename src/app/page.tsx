@@ -440,7 +440,7 @@ export default function HomePage() {
             </p>
             <a
               href="/faq"
-              className="inline-block border border-ink-900 bg-white px-6 py-4 text-base font-bold text-ink-900"
+              className="inline-block border border-ink-900 bg-white px-6 py-4 text-center text-base font-bold text-ink-900"
             >
               Answers to Commonly Asked Questions
             </a>
