@@ -234,7 +234,7 @@ export default function HomePage() {
       {/* SECTION 3 — THEO'S INTRODUCTION (two columns, no card/shadow) */}
       <div className="px-6 pb-10 sm:px-10">
         <div className="grid gap-6 sm:grid-cols-[0.8fr_1.2fr] sm:items-center sm:gap-8">
-          <div>
+          <div className="mx-auto w-[75%] sm:w-full">
             <div className="border border-ink-900 p-1">
               <Image
                 src="/images/homepage/theo-quote-photo.webp"
