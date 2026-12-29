@@ -413,13 +413,16 @@ export default function HomePage() {
         <p className="mb-2 text-sm font-black uppercase text-ink-900">
           How It Works
         </p>
-        <div className="grid gap-4 sm:grid-cols-[0.9fr_1.6fr] sm:items-start">
-          <p
-            className="text-[10rem] leading-none text-ink-900 sm:text-[13rem]"
-            style={{ fontFamily: "'Bodoni Moda', serif", fontWeight: 700 }}
-          >
-            Q
-          </p>
+        <div className="grid gap-4 sm:grid-cols-[26%_1fr] sm:items-start">
+          {/* eslint-disable-next-line @next/next/no-img-element -- static
+              decorative SVG trace, not a photographic asset; next/image
+              optimization/dangerouslyAllowSVG isn't needed here. */}
+          <img
+            src="/images/homepage/question-q.svg"
+            alt=""
+            aria-hidden="true"
+            className="w-[45%] max-w-[220px] sm:w-full sm:max-w-none"
+          />
           <div>
             <h2 className="mb-4 text-xl font-black text-ink-900 sm:text-2xl">
               Have Questions?
