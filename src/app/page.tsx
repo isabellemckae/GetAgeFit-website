@@ -489,18 +489,15 @@ export default function HomePage() {
         <PdfButton href={cta.primary.href}>{PRIMARY_CTA_LABEL}</PdfButton>
       </div>
 
-      {/* SECTION 9 — CLOSING BUILDING PHOTO + BRANDING. No building
-          exterior photo exists in this repo (confirmed, flagged in the
-          completion report) — flat gray swatch, no gradient/icon, matching
-          the PDF's own placeholder treatment for missing imagery rather
-          than the site's usual decorative placeholder. */}
-      <div
-        className="flex aspect-[4/3] items-center justify-center sm:aspect-[16/10]"
-        style={{ backgroundColor: PDF.photoGray }}
-      >
-        <p className="text-xs font-bold uppercase tracking-wide text-ink-900/50">
-          Building photo
-        </p>
+      {/* SECTION 9 — CLOSING BUILDING PHOTO + BRANDING */}
+      <div className="relative aspect-[4/3] sm:aspect-[16/10]">
+        <Image
+          src="/images/homepage/building-exterior.webp"
+          alt="Get Age Fit Transformation Studio building"
+          fill
+          sizes="820px"
+          className="object-cover"
+        />
       </div>
       <div className="flex items-center justify-center py-6" style={{ backgroundColor: PDF.purple }}>
         <Image
